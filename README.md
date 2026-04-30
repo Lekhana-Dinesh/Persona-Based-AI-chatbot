@@ -2,7 +2,7 @@
 
 Persona-Based AI Chatbot built as a Scaler Academy assignment using Next.js, Tailwind CSS, and the Google GenAI SDK for Gemini.
 
-Live Demo: Replace this placeholder with the deployed Vercel URL before final submission
+Live Demo: https://persona-based-ai-chatbot-five.vercel.app/
 
 GitHub Repo: https://github.com/Lekhana-Dinesh/Persona-Based-AI-chatbot
 
